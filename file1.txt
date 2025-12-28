@@ -1,3 +1,0 @@
-get line
-get second line
-get third line
